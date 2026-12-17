@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "api",
+      "runtimeExecutable": "/home/ayush/Desktop/project_0/backend/.venv/bin/uvicorn",
+      "runtimeArgs": ["scanner.api:app", "--host", "127.0.0.1", "--port", "8000", "--app-dir", "/home/ayush/Desktop/project_0/backend"],
+      "port": 8000
+    },
+    {
+      "name": "web",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["--prefix", "/home/ayush/Desktop/project_0/frontend", "run", "dev"],
+      "port": 3000
+    }
+  ]
+}
